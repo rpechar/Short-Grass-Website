@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Name — Home</title>
+  <meta name="description" content="Simple, fast, mobile-friendly starter website. Replace content and publish." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b0f14; --card:#111823; --muted:#9cb3c9; --text:#eaf2ff; --accent:#7cc0ff; --accent-2:#55e6c1;
+      --radius:18px; --shadow:0 10px 30px rgba(0,0,0,.25);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;height:100%;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--text);background:linear-gradient(180deg,#0b0f14 0%, #0e131a 40%, #0b0f14 100%);}  
+    a{color:var(--accent);text-decoration:none}
+    a:hover{opacity:.9}
+    .container{max-width:1080px;margin:0 auto;padding:24px}
+    header{position:sticky;top:0;background:rgba(11,15,20,.65);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.06);z-index:20}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.3px}
+    .brand .logo{width:36px;height:36px;border-radius:9px;background:linear-gradient(135deg,var(--accent),var(--accent-2));box-shadow:var(--shadow)}
+    .nav a{color:var(--text);opacity:.85}
+    .nav a:hover{opacity:1}
+    .navlinks{display:flex;gap:18px;align-items:center}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 16px;border-radius:12px;background:linear-gradient(135deg,var(--accent-2),var(--accent));color:#06121a;font-weight:700;box-shadow:var(--shadow);border:none;cursor:pointer}
+    .btn:hover{transform:translateY(-1px)}
+
+    .hero{padding:80px 24px 48px}
+    .hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center}
+    .badge{display:inline-flex;gap:8px;align-items:center;padding:8px 12px;border-radius:999px;background:rgba(124,192,255,.12);border:1px solid rgba(124,192,255,.25);color:var(--accent)}
+    h1{font-size:clamp(32px,5vw,56px);line-height:1.1;margin:16px 0 12px}
+    .lead{color:var(--muted);font-size:clamp(16px,1.5vw,18px)}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.08);border-radius:var(--radius);box-shadow:var(--shadow)}
+    .preview{min-height:260px;border-radius:var(--radius);background:radial-gradient(1200px 400px at 0% 0%, rgba(124,192,255,.18) 0%, transparent 60%),
+              radial-gradient(700px 220px at 100% 80%, rgba(85,230,193,.18) 0%, transparent 60%),
+              linear-gradient(180deg,#0f1622, #0b111a)}
+
+    section{padding:48px 24px}
+    h2{font-size:28px;margin:0 0 16px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .tile{padding:18px}
+    .tile h3{margin:0 0 4px}
+    .kicker{color:var(--muted);font-size:14px;margin:0 0 12px}
+
+    .projects .grid{grid-template-columns:repeat(2,1fr)}
+    .proj{display:flex;gap:16px;padding:16px}
+    .proj .thumb{width:88px;height:88px;border-radius:12px;background:linear-gradient(135deg,var(--accent),var(--accent-2));flex:none}
+
+    .contact .inner{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .input, textarea{width:100%;padding:12px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:#0e1621;color:var(--text)}
+    textarea{min-height:120px;resize:vertical}
+    .note{color:var(--muted);font-size:14px}
+
+    footer{padding:36px 24px;border-top:1px solid rgba(255,255,255,.06);color:var(--muted)}
+
+    @media (max-width:900px){
+      .hero .wrap{grid-template-columns:1fr}
+      .grid{grid-template-columns:1fr}
+      .projects .grid{grid-template-columns:1fr}
+      .contact .inner{grid-template-columns:1fr}
+      .navlinks{display:none}
+    }
+  </style>
+</head>
+<body>
+  <!-- HEADER / NAV -->
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <span><!-- Replace with your name or brand -->Your Name</span>
+      </div>
+      <nav class="navlinks" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container wrap">
+      <div>
+        <div class="badge">🔧 Simple starter site</div>
+        <h1>Build something great, fast.</h1>
+        <p class="lead">This is a clean, mobile‑friendly template you can publish today. Swap in your name, add a few lines about what you do, and you’re live.</p>
+        <div style="display:flex;gap:12px;margin-top:18px">
+          <a class="btn" href="#contact">Start a project</a>
+          <a href="#projects" class="btn" style="background:linear-gradient(135deg,transparent,transparent);color:var(--text);border:1px solid rgba(255,255,255,.12)">See work</a>
+        </div>
+      </div>
+      <div class="card preview" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <h2>About</h2>
+      <p class="kicker">Replace this with a short, specific bio.</p>
+      <div class="grid">
+        <div class="card tile">
+          <h3>Who I am</h3>
+          <p>I’m <strong>Your Name</strong>, a <em>role here</em> who helps clients with <em>your specialty</em>. I focus on clear results and fast iteration.</p>
+        </div>
+        <div class="card tile">
+          <h3>What I do</h3>
+          <p>Websites, automation, and simple tools that look good and load fast. I keep scope tight and communicate clearly.</p>
+        </div>
+        <div class="card tile">
+          <h3>How we work</h3>
+          <p>Short kickoff call → draft in 48 hours → iterate → launch. Fixed price options available.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="container">
+      <h2>Services</h2>
+      <div class="grid">
+        <div class="card tile">
+          <h3>Starter site</h3>
+          <p class="kicker">Launch this week</p>
+          <p>One‑page site (like this), email/contact, basic SEO, and analytics hook‑up.</p>
+        </div>
+        <div class="card tile">
+          <h3>Consulting</h3>
+          <p class="kicker">By the hour or sprint</p>
+          <p>Roadmapping, performance tuning, and workflow automation.</p>
+        </div>
+        <div class="card tile">
+          <h3>E‑commerce</h3>
+          <p class="kicker">Sell online</p>
+          <p>Product pages, checkout integration, taxes/shipping basics.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="projects">
+    <div class="container">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card proj">
+          <div class="thumb" aria-hidden="true"></div>
+          <div>
+            <h3>Project Title</h3>
+            <p class="kicker">A sentence about the impact.</p>
+            <a href="#">View case study →</a>
+          </div>
+        </article>
+        <article class="card proj">
+          <div class="thumb" aria-hidden="true"></div>
+          <div>
+            <h3>Another Project</h3>
+            <p class="kicker">What changed for the user.</p>
+            <a href="#">View case study →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2>Contact</h2>
+      <p class="kicker">Tell me about your project. I’ll reply within a day.</p>
+      <form class="card" style="padding:18px;" onsubmit="sendMailto(event)">
+        <div class="inner">
+          <div>
+            <label for="name">Name</label><br>
+            <input class="input" id="name" name="name" placeholder="Jane Doe" required>
+          </div>
+          <div>
+            <label for="email">Email</label><br>
+            <input class="input" id="email" name="email" type="email" placeholder="you@example.com" required>
+          </div>
+          <div style="grid-column:1/-1">
+            <label for="message">Message</label><br>
+            <textarea id="message" name="message" placeholder="A few details…" required></textarea>
+          </div>
+        </div>
+        <div style="display:flex;align-items:center;justify-content:space-between;margin-top:14px;gap:12px">
+          <button class="btn" type="submit">Send</button>
+          <span class="note">This sends via your email app (no backend needed).</span>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap">
+        <small>© <span id="year"></span> Your Name. All rights reserved.</small>
+        <div style="display:flex;gap:12px">
+          <a href="#">LinkedIn</a>
+          <a href="#">GitHub</a>
+          <a href="#">Email</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Sets current year in footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Simple mailto sender (no server needed)
+    function sendMailto(e){
+      e.preventDefault();
+      const name = encodeURIComponent(document.getElementById('name').value.trim());
+      const email = encodeURIComponent(document.getElementById('email').value.trim());
+      const message = encodeURIComponent(document.getElementById('message').value.trim());
+      const subject = `Website inquiry from ${name}`;
+      const body = `Name: ${name}%0AEmail: ${email}%0A%0A${message}`;
+      window.location.href = `mailto:you@yourdomain.com?subject=${subject}&body=${body}`;
+    }
+  </script>
+</body>
+</html>
